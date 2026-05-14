@@ -1,0 +1,4 @@
+config/Database.php
+public/uploads/
+__MACOSX
+.DS_Store

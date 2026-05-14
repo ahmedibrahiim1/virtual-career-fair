@@ -1,0 +1,75 @@
+/* Virtual Career Fair — app.css */
+:root {
+    --vcf-primary: #0d6efd;
+    --vcf-radius: 12px;
+    --vcf-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+}
+
+body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    background: #f4f6fb;
+}
+
+.card {
+    border-radius: var(--vcf-radius) !important;
+}
+
+.btn {
+    border-radius: 8px;
+}
+
+.navbar {
+    padding: .75rem 1.5rem;
+}
+
+.badge {
+    font-weight: 500;
+}
+
+.table th {
+    font-size: .8rem;
+    text-transform: uppercase;
+    letter-spacing: .5px;
+    color: #6c757d;
+}
+
+.list-group-item {
+    border-left: none;
+    border-right: none;
+}
+
+.list-group-item:first-child {
+    border-top: none;
+}
+
+.progress {
+    border-radius: 99px;
+}
+
+#chatBox {
+    font-size: .9rem;
+}
+
+.booth-card {
+    transition: transform .2s, box-shadow .2s;
+}
+
+.booth-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, .1) !important;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #c1c1c1;
+    border-radius: 99px;
+}
