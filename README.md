@@ -1,5 +1,5 @@
 # Virtual Career Fair & Networking Hub
-## CS251 SE-1 — Group Project Phase 2
+## CS251 SE-1 — Group Project 
 
 ---
 
